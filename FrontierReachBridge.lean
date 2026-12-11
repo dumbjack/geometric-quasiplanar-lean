@@ -1,4 +1,8 @@
-import FullNetworkBridge
+module
+
+public import FullNetworkBridge
+
+@[expose] public section
 
 namespace PSS.SuffixCut
 

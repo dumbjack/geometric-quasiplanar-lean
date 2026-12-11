@@ -1,4 +1,8 @@
-import BinaryBridgeDraft
+module
+
+public import BinaryBridgeDraft
+
+@[expose] public section
 
 namespace PSS.SuffixCut
 

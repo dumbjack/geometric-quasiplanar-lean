@@ -1,4 +1,8 @@
-import TraceSemantics
+module
+
+public import TraceSemantics
+
+@[expose] public section
 namespace PSS.Trace
 open PSS.Charging PSS.FrontierReach PSS.SuffixCut
 

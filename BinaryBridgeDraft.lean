@@ -1,4 +1,8 @@
-import SuffixCutDraft
+module
+
+public import SuffixCutDraft
+
+@[expose] public section
 
 /-! Round 03: bridge from the arithmetic suffix recurrence to actual binary
 compare-exchange on finite lists. Core Lean only; compiled with Lean 4.19.0 in Round 04. -/

@@ -1,4 +1,8 @@
-import SortingCount
+module
+
+public import SortingCount
+
+@[expose] public section
 namespace PSS.Paper
 open PSS.SuffixCut PSS.FrontierReach PSS.Dual
 

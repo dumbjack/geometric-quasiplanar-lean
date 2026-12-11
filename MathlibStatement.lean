@@ -1,6 +1,10 @@
-import Theorem12SimpleGraph
-import Mathlib.Analysis.Convex.Segment
-import Mathlib.Analysis.InnerProductSpace.PiL2
+module
+
+public import Theorem12SimpleGraph
+public import Mathlib.Analysis.Convex.Segment
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+
+@[expose] public section
 
 /-!
 # Mathlib-Native Statement Bridge for Theorem 1.2 (arXiv:2611.21416v3/v4)

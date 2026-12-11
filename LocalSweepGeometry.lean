@@ -1,4 +1,8 @@
-import Lemma47
+module
+
+public import Lemma47
+
+@[expose] public section
 namespace PSS.Paper
 open PSS.Dual
 

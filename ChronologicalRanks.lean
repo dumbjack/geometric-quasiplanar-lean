@@ -1,4 +1,8 @@
-import AdjacentCrossings
+module
+
+public import AdjacentCrossings
+
+@[expose] public section
 namespace PSS.Arrangement
 open PSS.Paper
 

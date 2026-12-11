@@ -1,5 +1,9 @@
-import RationalApprox
-import DualOrientation
+module
+
+public import RationalApprox
+public import DualOrientation
+
+@[expose] public section
 
 namespace PSS.RealGeom
 open PSS.Dual

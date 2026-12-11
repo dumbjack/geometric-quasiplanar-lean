@@ -1,4 +1,8 @@
-import ChargeRankBridge
+module
+
+public import ChargeRankBridge
+
+@[expose] public section
 namespace PSS.Trace
 open PSS.Charging
 

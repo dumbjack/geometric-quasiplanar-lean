@@ -1,6 +1,10 @@
-import ClearDenominators
-import VertexSplit
-import Mathlib.Data.Fintype.Pigeonhole
+module
+
+public import ClearDenominators
+public import VertexSplit
+public import Mathlib.Data.Fintype.Pigeonhole
+
+@[expose] public section
 
 namespace PSS.RealGeom
 open PSS.Dual PSS.Split PSS.Arrangement PSS.FrontierReach

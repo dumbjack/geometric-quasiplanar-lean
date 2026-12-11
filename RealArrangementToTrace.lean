@@ -1,6 +1,10 @@
-import PairHeight
-import LinePosition
-import TraceSemantics
+module
+
+public import PairHeight
+public import LinePosition
+public import TraceSemantics
+
+@[expose] public section
 
 namespace PSS.Arrangement
 

@@ -1,4 +1,8 @@
-import ReachSnapshot
+module
+
+public import ReachSnapshot
+
+@[expose] public section
 namespace PSS.FrontierReach
 open PSS.SuffixCut PSS.FrontierBudget
 

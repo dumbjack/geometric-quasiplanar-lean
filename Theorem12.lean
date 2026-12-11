@@ -1,5 +1,9 @@
-import RealGraphReduction
-import Theorem12Integer
+module
+
+public import RealGraphReduction
+public import Theorem12Integer
+
+@[expose] public section
 
 namespace PSS.Final
 open PSS.RealGeom PSS.Dual PSS.Split PSS.Arrangement

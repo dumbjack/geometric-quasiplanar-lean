@@ -1,4 +1,8 @@
-import Lemma47
+module
+
+public import Lemma47
+
+@[expose] public section
 namespace PSS.SuffixCut
 
 def smaller (a : Nat) (xs : Bits) : Nat := (xs.filter (fun b => b < a)).length

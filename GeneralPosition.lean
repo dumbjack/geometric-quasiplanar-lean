@@ -1,4 +1,8 @@
-import FinitePerturbation
+module
+
+public import FinitePerturbation
+
+@[expose] public section
 namespace PSS.Perturb
 open PSS.Dual PSS.Split PSS.Arrangement PSS.Paper PSS.FrontierReach
 

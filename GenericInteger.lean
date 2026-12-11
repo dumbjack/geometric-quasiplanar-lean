@@ -1,4 +1,8 @@
-import GeneralPosition
+module
+
+public import GeneralPosition
+
+@[expose] public section
 namespace PSS.Perturb
 open PSS.Dual PSS.Split PSS.Arrangement PSS.Paper
 

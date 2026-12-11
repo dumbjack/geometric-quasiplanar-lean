@@ -1,4 +1,8 @@
-import ChargeExistence
+module
+
+public import ChargeExistence
+
+@[expose] public section
 namespace PSS.Charging
 open PSS.FrontierReach
 

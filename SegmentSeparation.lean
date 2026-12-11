@@ -1,6 +1,10 @@
-import RealGeometry
-import Mathlib.Topology.Order.Compact
-import Mathlib.Topology.Algebra.Ring.Real
+module
+
+public import RealGeometry
+public import Mathlib.Topology.Order.Compact
+public import Mathlib.Topology.Algebra.Ring.Real
+
+@[expose] public section
 
 namespace PSS.RealGeom
 

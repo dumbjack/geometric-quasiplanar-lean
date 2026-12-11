@@ -1,5 +1,9 @@
-import CollinearPerturbation
-import Mathlib.Combinatorics.SimpleGraph.Finite
+module
+
+public import CollinearPerturbation
+public import Mathlib.Combinatorics.SimpleGraph.Finite
+
+@[expose] public section
 
 namespace PSS.Final
 open PSS.RealGeom PSS.Split PSS.Arrangement

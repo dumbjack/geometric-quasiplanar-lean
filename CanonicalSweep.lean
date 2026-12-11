@@ -1,5 +1,9 @@
-import EndpointRanks
-import RawGeometryBound
+module
+
+public import EndpointRanks
+public import RawGeometryBound
+
+@[expose] public section
 namespace PSS.Arrangement
 open PSS.Paper PSS.FrontierReach PSS.Charging
 

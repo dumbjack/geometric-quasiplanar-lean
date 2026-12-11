@@ -1,4 +1,8 @@
-import DualOrientation
+module
+
+public import DualOrientation
+
+@[expose] public section
 namespace PSS.Trace
 open PSS.Charging PSS.FrontierReach PSS.SuffixCut PSS.Dual
 

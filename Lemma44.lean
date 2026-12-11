@@ -1,4 +1,8 @@
-import LinePosition
+module
+
+public import LinePosition
+
+@[expose] public section
 namespace PSS.Paper
 open PSS.SuffixCut PSS.FrontierReach
 

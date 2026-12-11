@@ -1,4 +1,8 @@
-import GateGeometry47
+module
+
+public import GateGeometry47
+
+@[expose] public section
 
 namespace PSS.Paper
 open PSS.Trace PSS.Charging PSS.Dual PSS.SuffixCut PSS.FrontierReach

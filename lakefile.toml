@@ -1,6 +1,6 @@
 name = "GeometricQuasiplanar"
-version = "1.0.0"
-defaultTargets = ["GeometricQuasiplanar"]
+version = "1.1.0"
+defaultTargets = ["GeometricQuasiplanar", "Challenge", "Solution"]
 
 [[require]]
 name = "mathlib"
@@ -9,3 +9,12 @@ rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 
 [[lean_lib]]
 name = "GeometricQuasiplanar"
+roots = ["AdjacentCrossings", "AffineField45", "Audit", "AuditRound06", "AuditRound07", "BinaryBridgeDraft", "CanonicalSweep", "ChargeAssembly", "ChargeExistence", "ChargeRankBridge", "ChargingCount", "ChronologicalRanks", "ClearDenominators", "CollinearPerturbation", "CrossAssembly", "DeepMindCompatBridge", "DescendingFailure", "DistinctEdges", "DualOrientation", "DualSweepGeometry", "EdgeBound", "EndpointRanks", "FinalSweepBound", "FiniteCut", "FinitePerturbation", "FirstExitSides", "FourCaseCharge", "FrontierBudgetDraft", "FrontierReachBridge", "FullNetworkBridge", "GateGeometry47", "GateSelection", "GeneralPosition", "GenericInteger", "GeometricEdgeCount", "GlobalReach", "Lemma44", "Lemma45", "Lemma46", "Lemma47", "LinePosition", "LocalSweepGeometry", "MarkBudget", "MathlibStatement", "PairHeight", "RationalApprox", "RawGeometry", "RawGeometryBound", "ReachSnapshot", "RealArrangementToTrace", "RealGeometry", "RealGraphReduction", "SegmentSeparation", "SortingCount", "SuffixCutDraft", "SweepConstruction", "SweepCutInsertion", "SweepFromGeometry", "Theorem12", "Theorem12Integer", "Theorem12SimpleGraph", "TraceCount", "TraceSemantics", "VertexSplit", "ZeroOneBridge", "GeometricQuasiplanar"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

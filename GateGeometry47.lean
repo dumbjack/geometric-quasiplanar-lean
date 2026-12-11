@@ -1,5 +1,9 @@
-import Lemma46
-import DistinctEdges
+module
+
+public import Lemma46
+public import DistinctEdges
+
+@[expose] public section
 
 namespace PSS.Paper
 open PSS.Trace PSS.Charging PSS.Dual PSS.SuffixCut PSS.FrontierReach

@@ -1,4 +1,8 @@
-import EdgeBound
+module
+
+public import EdgeBound
+
+@[expose] public section
 namespace PSS.Paper
 open PSS.SuffixCut PSS.FrontierReach PSS.Trace PSS.Charging
 

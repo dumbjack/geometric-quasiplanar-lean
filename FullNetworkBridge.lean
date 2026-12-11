@@ -1,4 +1,8 @@
-import DescendingFailure
+module
+
+public import DescendingFailure
+
+@[expose] public section
 
 namespace PSS.SuffixCut
 

@@ -1,4 +1,8 @@
-import Lean
+module
+
+public import Lean
+
+@[expose] public section
 
 /-! PSS Round 04, verified arithmetic kernel of Lemma 4.4.
 The mapping from a finite reachable wire set to these abstract state transitions

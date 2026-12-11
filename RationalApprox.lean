@@ -1,6 +1,10 @@
-import RealGeometry
-import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import Mathlib.Data.Rat.Cast.Order
+module
+
+public import RealGeometry
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.Data.Rat.Cast.Order
+
+@[expose] public section
 
 namespace PSS.RealGeom
 

@@ -1,4 +1,8 @@
-import Lean
+module
+
+public import Lean
+
+@[expose] public section
 
 /-!
 PSS geometric quasiplanar graph, Round 02, 2026-12-11.

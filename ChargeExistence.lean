@@ -1,4 +1,8 @@
-import FourCaseCharge
+module
+
+public import FourCaseCharge
+
+@[expose] public section
 namespace PSS.Charging
 
 theorem exists_least (p : Nat → Prop) (he : ∃ n, p n) :

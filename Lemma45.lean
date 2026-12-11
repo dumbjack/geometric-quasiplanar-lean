@@ -1,4 +1,8 @@
-import Lemma44
+module
+
+public import Lemma44
+
+@[expose] public section
 namespace PSS.Paper
 open PSS.SuffixCut PSS.FrontierReach
 

@@ -1,4 +1,8 @@
-import ChargingCount
+module
+
+public import ChargingCount
+
+@[expose] public section
 namespace PSS.FrontierReach
 open PSS.SuffixCut
 

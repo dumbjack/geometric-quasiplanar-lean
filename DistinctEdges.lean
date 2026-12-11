@@ -1,4 +1,8 @@
-import CrossAssembly
+module
+
+public import CrossAssembly
+
+@[expose] public section
 namespace PSS.Trace
 open PSS.Dual
 

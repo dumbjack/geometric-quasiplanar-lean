@@ -1,6 +1,10 @@
-import MathlibStatement
-import Mathlib.Data.Set.Card
-import Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic
+module
+
+public import MathlibStatement
+public import Mathlib.Data.Set.Card
+public import Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic
+
+@[expose] public section
 
 /-!
 # External Definition Compatibility Bridge (Google DeepMind `formal-papers`)

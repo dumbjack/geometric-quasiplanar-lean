@@ -1,4 +1,8 @@
-import SweepConstruction
+module
+
+public import SweepConstruction
+
+@[expose] public section
 namespace PSS.Paper
 open PSS.SuffixCut PSS.FrontierReach PSS.Trace PSS.Charging PSS.Dual
 

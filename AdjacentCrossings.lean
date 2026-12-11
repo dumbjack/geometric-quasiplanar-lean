@@ -1,4 +1,8 @@
-import RealArrangementToTrace
+module
+
+public import RealArrangementToTrace
+
+@[expose] public section
 namespace PSS.Arrangement
 open PSS.Paper PSS.FrontierReach
 

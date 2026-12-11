@@ -1,4 +1,8 @@
-import TraceCount
+module
+
+public import TraceCount
+
+@[expose] public section
 namespace PSS.Trace
 open PSS.Charging
 

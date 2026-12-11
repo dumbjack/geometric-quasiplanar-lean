@@ -1,4 +1,8 @@
-import ChronologicalRanks
+module
+
+public import ChronologicalRanks
+
+@[expose] public section
 namespace PSS.Arrangement
 open PSS.Paper
 

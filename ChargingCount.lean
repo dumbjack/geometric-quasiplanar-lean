@@ -1,4 +1,8 @@
-import MarkBudget
+module
+
+public import MarkBudget
+
+@[expose] public section
 namespace PSS.FrontierReach
 open PSS.SuffixCut
 

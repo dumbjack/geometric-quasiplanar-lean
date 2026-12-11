@@ -29,3 +29,15 @@ The original 65 files are reproduced byte-for-byte at this frozen-source commit,
 Formalization, proof generation and verification tooling were AI-led, with human project organization, task direction and maintenance by dumbjack. No human peer review or endorsement from the original mathematical authors is claimed. The project name PSS reflects the historical conjecture and is not a citation to the authors of the 2026 paper.
 
 This project covers the straight-line geometric theorem, not the more general topological quasiplanarity bound. The DeepMind definition adapter credits the upstream work in NOTICE. Apache-2.0 applies to the contributed sources; third-party works and dependencies retain their own licences.
+
+## Palomar-compatible module-system port
+
+The new snapshot adapts the frozen development for the current Palomar intake
+rules. Each source now has a module header, public imports and exposed public
+section. The original source proof bodies are retained. The tag
+`v1.0-round21` preserves the original byte-for-byte source.
+`Challenge.lean` declares the theorem and its independently readable crossing
+definition using only Mathlib. `Solution.lean` proves exactly the same declarations
+using the Round 21 Mathlib bridge; it does not import Challenge. Comparator
+checks both the definition and the theorem. Challenge's deliberate `sorry`
+is not used in the proof. See [verification notes](docs/verification.md).

@@ -1,4 +1,8 @@
-import GateSelection
+module
+
+public import GateSelection
+
+@[expose] public section
 namespace PSS.Dual
 
 structure Point where

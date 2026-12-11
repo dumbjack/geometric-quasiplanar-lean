@@ -1,4 +1,8 @@
-import ChargeAssembly
+module
+
+public import ChargeAssembly
+
+@[expose] public section
 namespace PSS.Charging
 open PSS.FrontierReach
 

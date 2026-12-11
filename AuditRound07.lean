@@ -1,4 +1,8 @@
-import GlobalReach
+module
+
+public import GlobalReach
+
+@[expose] public section
 
 #print axioms PSS.FrontierReach.advance_step
 #print axioms PSS.FrontierReach.mem_cutUpdate

@@ -1,4 +1,8 @@
-import GenericInteger
+module
+
+public import GenericInteger
+
+@[expose] public section
 namespace PSS.Final
 open PSS.Dual PSS.Split PSS.Arrangement PSS.Paper PSS.Perturb
 

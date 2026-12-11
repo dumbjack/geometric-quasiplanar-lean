@@ -1,5 +1,9 @@
-import DistinctEdges
-import GeometricEdgeCount
+module
+
+public import DistinctEdges
+public import GeometricEdgeCount
+
+@[expose] public section
 namespace PSS.Split
 open PSS.Dual PSS.Arrangement PSS.FrontierReach
 

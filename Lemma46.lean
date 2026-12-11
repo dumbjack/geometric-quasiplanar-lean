@@ -1,5 +1,9 @@
-import PairHeight
-import TraceCount
+module
+
+public import PairHeight
+public import TraceCount
+
+@[expose] public section
 namespace PSS.Paper
 open PSS.SuffixCut PSS.FrontierReach PSS.Charging PSS.Trace
 

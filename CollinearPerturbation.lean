@@ -1,5 +1,9 @@
-import SegmentSeparation
-import Theorem12
+module
+
+public import SegmentSeparation
+public import Theorem12
+
+@[expose] public section
 
 namespace PSS.RealGeom
 open PSS.Split PSS.Arrangement

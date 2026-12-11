@@ -1,5 +1,9 @@
-import FrontierReachBridge
-import FrontierBudgetDraft
+module
+
+public import FrontierReachBridge
+public import FrontierBudgetDraft
+
+@[expose] public section
 
 namespace PSS.FrontierReach
 

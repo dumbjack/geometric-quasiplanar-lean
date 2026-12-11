@@ -1,0 +1,7 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": ["GeometricQuasiplanarRegistry.theorem_1_2"],
+  "definition_names": ["GeometricQuasiplanarRegistry.edgesCross"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

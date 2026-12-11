@@ -1,4 +1,8 @@
-import CanonicalSweep
+module
+
+public import CanonicalSweep
+
+@[expose] public section
 namespace PSS.Arrangement
 open PSS.Paper PSS.FrontierReach PSS.Charging
 

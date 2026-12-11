@@ -1,4 +1,8 @@
-import ZeroOneBridge
+module
+
+public import ZeroOneBridge
+
+@[expose] public section
 namespace PSS.SuffixCut
 
 theorem descending_split (t : Nat) (xs : Bits)

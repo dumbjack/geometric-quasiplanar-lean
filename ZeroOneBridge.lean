@@ -1,4 +1,8 @@
-import FiniteCut
+module
+
+public import FiniteCut
+
+@[expose] public section
 
 namespace PSS.SuffixCut
 

@@ -1,4 +1,8 @@
-import VertexSplit
+module
+
+public import VertexSplit
+
+@[expose] public section
 namespace PSS.Perturb
 open PSS.Dual PSS.Split PSS.Arrangement PSS.FrontierReach
 

@@ -1,4 +1,8 @@
-import FirstExitSides
+module
+
+public import FirstExitSides
+
+@[expose] public section
 namespace PSS.Trace
 open PSS.Charging
 

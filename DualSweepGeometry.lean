@@ -1,4 +1,8 @@
-import SweepFromGeometry
+module
+
+public import SweepFromGeometry
+
+@[expose] public section
 namespace PSS.Arrangement
 open PSS.Paper PSS.FrontierReach PSS.Charging PSS.Dual
 

@@ -1,4 +1,8 @@
-import LinePosition
+module
+
+public import LinePosition
+
+@[expose] public section
 namespace PSS.Charging
 abbrev Line := Bool × Nat -- false black, true grey
 abbrev Mark := Line × Nat

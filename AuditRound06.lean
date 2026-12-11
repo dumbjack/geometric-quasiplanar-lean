@@ -1,4 +1,8 @@
-import ReachSnapshot
+module
+
+public import ReachSnapshot
+
+@[expose] public section
 
 #print axioms PSS.SuffixCut.mem_cutWiresAt
 #print axioms PSS.SuffixCut.reachNet_expandFull_iff

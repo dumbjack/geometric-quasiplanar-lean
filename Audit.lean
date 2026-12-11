@@ -1,5 +1,9 @@
-import FiniteCut
-import FrontierBudgetDraft
+module
+
+public import FiniteCut
+public import FrontierBudgetDraft
+
+@[expose] public section
 
 #print axioms PSS.SuffixCut.reach_weaken
 #print axioms PSS.SuffixCut.suffix_cut

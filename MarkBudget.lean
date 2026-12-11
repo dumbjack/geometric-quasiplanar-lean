@@ -1,4 +1,8 @@
-import GlobalReach
+module
+
+public import GlobalReach
+
+@[expose] public section
 
 namespace PSS.FrontierReach
 open PSS.SuffixCut
