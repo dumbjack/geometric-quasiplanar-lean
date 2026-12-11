@@ -1,0 +1,31 @@
+# A Lean 4 Formalization of the Geometric Quasiplanar Graph Theorem
+
+Maintainer: **dumbjack**. This is an AI-led formalization of an existing mathematical theorem, not a claim to discover the theorem or to be the first formalization.
+
+We formalize Theorem 1.2 of Aleksa Milojević, Patryk Morawski, János Pach, Ankan Sadhu, Benny Sudakov, Gábor Tardos, István Tomon and Ji Zeng, *Quadratic and linear bounds for quasiplanar graphs*, [arXiv:2611.21416v4](https://arxiv.org/abs/2611.21416v4). A finite straight-line geometric graph with n vertices and no k pairwise crossing edges has at most 8kn edges, under the paper's standard nondegeneracy conventions.
+
+## Frozen development (Round 21, 2026-12-12)
+* 63 original Round 19 Lean modules; two additional Round 21 compatibility modules.
+* `PSS.Final.theorem_1_2_simpleGraph` is the original theorem.
+* `Round21Bridges.mathlib_theorem_1_2` uses Mathlib's Euclidean plane, segment, and openSegment with no general-position restriction.
+* `Round21Bridges.DeepMindCompat.ncard_edgeSet_le_eight_mul_k_mul_card_of_no_k_dmEdgesCross` and its k=3 corollary provide compatibility with the cited DeepMind definitions. The stronger general-position premise is confined to this adapter.
+* The frozen source archive SHA-256 is `eb429929b73065f8660373a02d3a06c0350514e803b8337d73c14a5922059739`. The 65 individual Lean source hashes are listed in `evidence/frozen-lean-sha256.txt`.
+
+The Round 20 project-independent Linux CI audit rebuilt and replayed all 63 source modules; the final theorem and independent paper-facing statement depended only on propext, Classical.choice and Quot.sound. All four negative tests passed. Round 21's two bridges were subsequently compiled and kernel-replayed; their saved log is included. These are project-commissioned verification records, not third-party academic endorsements. No Palomar certification is claimed here.
+
+## Reproduction
+
+Lean 4.36.0, Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842. Install elan and use:
+
+```sh
+lake exe cache get
+lake build
+```
+
+The original 65 files are reproduced byte-for-byte at this frozen-source commit, except where a subsequent v1.1 module-system adaptation is explicitly labelled. No generated project proof artifacts are committed.
+
+## Attribution and AI disclosure
+
+Formalization, proof generation and verification tooling were AI-led, with human project organization, task direction and maintenance by dumbjack. No human peer review or endorsement from the original mathematical authors is claimed. The project name PSS reflects the historical conjecture and is not a citation to the authors of the 2026 paper.
+
+This project covers the straight-line geometric theorem, not the more general topological quasiplanarity bound. The DeepMind definition adapter credits the upstream work in NOTICE. Apache-2.0 applies to the contributed sources; third-party works and dependencies retain their own licences.

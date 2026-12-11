@@ -1,0 +1,13 @@
+[1/3] Compiling MathlibStatement.lean...
+'Round21Bridges.mathlib_theorem_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+[2/3] Compiling DeepMindCompatBridge.lean...
+'Round21Bridges.DeepMindCompat.ncard_edgeSet_le_eight_mul_k_mul_card_of_no_k_dmEdgesCross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Round21Bridges.DeepMindCompat.ncard_edgeSet_le_twenty_four_mul_card_of_no_three_dmEdgesCross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[3/3] Running leanchecker kernel replay...
+replaying MathlibStatement
+replaying DeepMindCompatBridge
+ALL CHECKS PASSED.

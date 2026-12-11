@@ -1,0 +1,8 @@
+Geometric Quasiplanar Graph Theorem Lean formalization
+Maintainer: dumbjack
+Round 21 bridge: DeepMindCompatBridge.lean adapts the geometric drawing
+and edge-crossing definitions from Google DeepMind's formal-papers:
+https://github.com/google-deepmind/formal-papers/blob/7308d778fb017668cbed66cd6ebb2cd693f6d181/PaperLib/Combinatorics/PlanarIncidence/GeometricDrawing.lean
+Upstream licence: Apache-2.0. Definitions are renamed and adapted;
+the compatibility proofs and arbitrary-k bound are this formalization's work.
+Original mathematical theorem: Milojević et al., arXiv:2611.21416v4.
