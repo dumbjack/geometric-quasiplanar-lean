@@ -8,10 +8,14 @@ project:
     The principal statement uses Mathlib's EuclideanSpace, SimpleGraph, segment,
     and openSegment. The proof imposes no general-position assumption.
   authors:
-    - "dumbjack"
+    - name: "Hong Haomiao"
+      github: "dumbjack"
+      orcid: "0009-0001-0920-7214"
   license: "Apache-2.0"
   responsible_maintainers:
-    - "dumbjack"
+    - name: "Hong Haomiao"
+      github: "dumbjack"
+      orcid: "0009-0001-0920-7214"
 repository:
   role: substantive-development
 classification:
