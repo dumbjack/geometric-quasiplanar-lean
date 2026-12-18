@@ -8,12 +8,12 @@ project:
     The principal statement uses Mathlib's EuclideanSpace, SimpleGraph, segment,
     and openSegment. The proof imposes no general-position assumption.
   authors:
-    - name: "Hong Haomiao"
+    - name: "洪浩淼 (Hong Haomiao)"
       github: "dumbjack"
       orcid: "0009-0001-0920-7214"
   license: "Apache-2.0"
   responsible_maintainers:
-    - name: "Hong Haomiao"
+    - name: "洪浩淼 (Hong Haomiao)"
       github: "dumbjack"
       orcid: "0009-0001-0920-7214"
 repository:
@@ -58,18 +58,18 @@ automation:
     - method: agent
       models: ["ChatGPT / Codex (historical model versions not fully recorded)"]
       framework: "AI coding agents and Lean 4"
-      tool_setup: "AI-led decomposition, iterative proof generation, compilation, independent clean Linux CI, kernel replay, axiom and statement audits; human organization and task direction."
+      tool_setup: "AI-generated proof decomposition, iterative proof generation, compilation, independent clean Linux CI, kernel replay, axiom and statement audits."
       cost:
         wall_time: "not independently tracked"
         spend_usd: "not tracked"
         hardware: "local macOS and GitHub-hosted Linux CI"
       prompting_notes: "Decompose the cited theorem into formal lemmas; iteratively close errors; preserve full generality and audit the graph statement."
   spend_usd: "not tracked"
-  notes: "The human maintainer directed the formalization and approved public release. AI was the primary driver of proof code and technical report. Human line-by-line proof review is not claimed."
+  notes: "洪浩淼 (Hong Haomiao) (GitHub: dumbjack) helped design the automation workflow and serves as project maintainer. AI agents generated the new mathematical reasoning and Lean proofs for this project. The maintainer claims no personal authorship of the mathematical arguments or proof code. Credit for prior results and formalizations belongs to the cited authors. Verification used automated tools. No independent human mathematical review is claimed."
 fidelity:
   divergences: "Main result uses explicitly injective vertex placement, usual nondegeneracy (no third vertex on an edge), and forbids a subset of exactly k pairwise crossing edges. No additional general-position restriction. It excludes arbitrary curved edges and multigraphs, as intended by the cited geometric-graph theorem."
 review:
-  status: "self-assessed; independent computational acceptance within project"
+  status: "Independent computational checks within the project"
   reviewers: []
   notes: "Round20 replayed all 63 original modules on a clean Linux runner and independently restated the paper theorem. Round21 added two compatibility modules. All 65 ported modules were recompiled on local Lean 4.36.0. Challenge is statement-only; Solution depends only on standard axioms. No human peer review or paper-author endorsement claimed."
 alignment:
