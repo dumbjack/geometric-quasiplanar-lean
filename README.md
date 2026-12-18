@@ -1,11 +1,13 @@
 # A Lean 4 Formalization of the Geometric Quasiplanar Graph Theorem
 
+> To the best of our knowledge as of December 18, 2026, this is the **first publicly available Lean 4 formalization** of the 8kn edge bound for geometric quasiplanar graphs for arbitrary k (Theorem 1.2 of Milojević et al.).
+
 **Contribution and AI disclosure**
 
 洪浩淼 (Hong Haomiao) (GitHub: dumbjack) helped design the automation workflow and serves as project maintainer. AI agents generated the new mathematical reasoning and Lean proofs for this project. The maintainer claims no personal authorship of the mathematical arguments or proof code. Credit for prior results and formalizations belongs to the cited authors. Verification used automated tools. No independent human mathematical review is claimed.
 
 
-This is a formalization of an existing mathematical theorem, not a claim to discover the theorem or to be the first formalization.
+The original mathematical theorem is due to Milojević et al.
 
 We formalize Theorem 1.2 of Aleksa Milojević, Patryk Morawski, János Pach, Ankan Sadhu, Benny Sudakov, Gábor Tardos, István Tomon and Ji Zeng, *Quadratic and linear bounds for quasiplanar graphs*, [arXiv:2611.21416v4](https://arxiv.org/abs/2611.21416v4). A finite straight-line geometric graph with n vertices and no k pairwise crossing edges has at most 8kn edges, under the paper's standard nondegeneracy conventions.
 
