@@ -1,6 +1,11 @@
 # A Lean 4 Formalization of the Geometric Quasiplanar Graph Theorem
 
-Maintainer: **dumbjack**. This is an AI-led formalization of an existing mathematical theorem, not a claim to discover the theorem or to be the first formalization.
+**Contribution and AI disclosure**
+
+洪浩淼 (Hong Haomiao) (GitHub: dumbjack) helped design the automation workflow and serves as project maintainer. AI agents generated the new mathematical reasoning and Lean proofs for this project. The maintainer claims no personal authorship of the mathematical arguments or proof code. Credit for prior results and formalizations belongs to the cited authors. Verification used automated tools. No independent human mathematical review is claimed.
+
+
+This is a formalization of an existing mathematical theorem, not a claim to discover the theorem or to be the first formalization.
 
 We formalize Theorem 1.2 of Aleksa Milojević, Patryk Morawski, János Pach, Ankan Sadhu, Benny Sudakov, Gábor Tardos, István Tomon and Ji Zeng, *Quadratic and linear bounds for quasiplanar graphs*, [arXiv:2611.21416v4](https://arxiv.org/abs/2611.21416v4). A finite straight-line geometric graph with n vertices and no k pairwise crossing edges has at most 8kn edges, under the paper's standard nondegeneracy conventions.
 
@@ -26,7 +31,7 @@ The original 65 files are reproduced byte-for-byte at this frozen-source commit,
 
 ## Attribution and AI disclosure
 
-Formalization, proof generation and verification tooling were AI-led, with human project organization, task direction and maintenance by dumbjack. No human peer review or endorsement from the original mathematical authors is claimed. The project name PSS reflects the historical conjecture and is not a citation to the authors of the 2026 paper.
+No human peer review or endorsement from the original mathematical authors is claimed. The project name PSS reflects the historical conjecture and is not a citation to the authors of the 2026 paper.
 
 This project covers the straight-line geometric theorem, not the more general topological quasiplanarity bound. The DeepMind definition adapter credits the upstream work in NOTICE. Apache-2.0 applies to the contributed sources; third-party works and dependencies retain their own licences.
 
